@@ -1,0 +1,23 @@
+src/content/docs/cache/how-to/purge-cache/purge-by-hostname.mdx
+  s_b24a0463f5b20e::t_5a8d7a8613bcbd 25
+src/content/docs/cache/how-to/purge-cache/purge-by-tags.mdx
+  s_b24a0463f5b20e::t_b153d26def26dc 60
+src/content/docs/cache/how-to/purge-cache/purge_by_prefix.mdx
+  s_b24a0463f5b20e::t_e8d2ba902bf041 36,62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "7adbd4d9d83e2538f5e8723c02deafb560ebd50e",
+  "prompts": {},
+  "sessions": {
+    "s_b24a0463f5b20e": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_fdf53f8ecffetcneQXYcixfJ0C",
+        "model": "grok-4.6"
+      },
+      "human_author": "Chenxi Zhang <chenxi@cloudflare.com>"
+    }
+  }
+}
