@@ -1,0 +1,21 @@
+src/content/docs/cache/how-to/cache-keys.mdx
+  s_a70ae6e974b9c0::t_d837a3ccaa4b4b 114
+  s_a70ae6e974b9c0::t_7274527e27a847 113
+  s_a70ae6e974b9c0::t_9f41c2296ce800 115-116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "6982d5b9627d55eb5e04326c016d4865b4175c88",
+  "prompts": {},
+  "sessions": {
+    "s_a70ae6e974b9c0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0438f-37ba-7240-8bd1-c440db06f192",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "Chenxi Zhang <chenxi@cloudflare.com>"
+    }
+  }
+}
